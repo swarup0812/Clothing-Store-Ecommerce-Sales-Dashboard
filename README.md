@@ -1,7 +1,7 @@
-# Contoso Sales Analysis Dashboard
+# Clothing Store E-commerce Sales Dashboard
 
 ## Project Overview
-Created an interactive Power BI dashboard to analyze and visualize sales data, presenting key information through charts and visual reports.
+Developed an interactive Power BI dashboard to analyze clothing store e-commerce sales and profitability, helping explore monthly profit trends and product sub-category performance.
 
 ## Tools Used
 - Microsoft Power BI
@@ -9,12 +9,13 @@ Created an interactive Power BI dashboard to analyze and visualize sales data, p
 - Sales Data Analysis
 
 ## Key Highlights
-- Explored sales data through an interactive dashboard.
-- Presented sales information using visual reports.
-- Organized data insights to make analysis easier.
+- Analyzed monthly profit trends.
+- Visualized profit across product sub-categories.
+- Used interactive filters for quarter and state.
+- Presented sales insights through interactive visual reports.
 
 ## Project Type
-Personal Learning Project
+Personal Project
 
 ## Author
 Swarup Gaikwad
